@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+desktop.ini
+requires.txt
+Procfile
+similarity_float64.pkl.bak
+convert_sim.py
+inspect_out.txt
+check.txt
+nb_code.txt
+health.txt
+verify_out.txt
+verify_rec.py
+tracked.txt
