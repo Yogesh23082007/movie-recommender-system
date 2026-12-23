@@ -2,14 +2,28 @@
 .idea/
 __pycache__/
 desktop.ini
+
+# not needed to run the app (kept locally)
 requires.txt
 Procfile
+setup.sh
+script.ipynb
 similarity_float64.pkl.bak
+
+# local dev/scratch artifacts
 convert_sim.py
+inspect_data.py
 inspect_out.txt
+verify_rec.py
+verify_out.txt
+ui_test.py
+ui_test_report.txt
+data_report.txt
+gstate.txt
+tracked.txt
+push_log.txt
+pcheck.txt
+alive.txt
+health.txt
 check.txt
 nb_code.txt
-health.txt
-verify_out.txt
-verify_rec.py
-tracked.txt
